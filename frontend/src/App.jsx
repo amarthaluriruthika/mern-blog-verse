@@ -1,14 +1,16 @@
 
 //import ProductCard from "./Productcard"
-import NavBar from "./NavBar"
-import SignUp from "./SignUp"
+import NavB from "./NavB"
+import SignIn from "./SignIn"
+// import SignUp from "./SignUp"
 function App() {
 
 
   return (
     <div >
-      <NavBar/>
-      <SignUp/>
+      <NavB/>
+     
+      <SignIn/>
    
     </div>
   )
