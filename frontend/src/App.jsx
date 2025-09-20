@@ -1,18 +1,24 @@
 
 //import ProductCard from "./Productcard"
-import NavB from "./NavB"
+
 import SignIn from "./SignIn"
-// import SignUp from "./SignUp"
+import Home from "./Home"
+import { Routes ,Route} from "react-router-dom" 
+import SignUp from "./SignUp"
 function App() {
 
 
   return (
-    <div >
-      <NavB/>
+    <Routes>
      
-      <SignIn/>
+      
+      <Route path="/signup" element={<SignUp/>}/>
+      <Route path="/signin" element={<SignIn/>}/>
+      <Route path="/" element={<Home/>}/>
+
+
    
-    </div>
+    </Routes>
   )
 
 }
