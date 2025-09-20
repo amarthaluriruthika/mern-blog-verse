@@ -58,7 +58,7 @@ function Home() {
     }]
     return (
         
-        <div className="flex flex-col items-center h-17 mt-14 gap-6 bg-gray-50">
+        <div className="flex flex-col items-center h-17  gap-6 bg-gray-50">
             <NavBar/>
             
             <h1 className="font bold text-2xl text-black">Welcome to BlogVerse</h1>
